@@ -10,17 +10,17 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.sanket.patches"
 
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Muse glasses patches"
+        description = "Meta AI (Muse) patches that offer Meta glasses connection outside the US beta."
+        source = "https://github.com/sanketkheni01/morphe-muse-patches"
+        author = "sanketkheni01"
+        contact = "https://github.com/sanketkheni01/morphe-muse-patches/issues"
+        website = "https://github.com/sanketkheni01/morphe-muse-patches"
         license = "GPLv3"
     }
 }
